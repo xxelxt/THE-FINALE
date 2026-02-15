@@ -12,7 +12,7 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "dingteaupload.s3.amazonaws.com",
+        hostname: "dteaupld.s3.amazonaws.com",
       },
       {
         protocol: "https",
