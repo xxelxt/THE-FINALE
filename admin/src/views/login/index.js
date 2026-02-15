@@ -120,7 +120,7 @@ const Login = () => {
                   </Title> */}
                   <div className='text-center'>
                     <img
-                      src='https://dteaupld.s3.amazonaws.com/upld/public/LOGO_FULL.png'
+                      src='https://dteaupld.s3.amazonaws.com/dteaupld/public/LOGO_FULL.png'
                       alt='Logo'
                       className='brand-logo'
                       style={{ maxWidth: '250px', paddingBottom: '20px' }}
